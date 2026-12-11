@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlweb-mcp-query-transpiler"
+version = "0.1.0"
+description = "Translates NLWeb conversational natural-language queries and Schema.org typed predicates into validated MCP tool call arguments with strict JSON-Schema type coercion and constraint checks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+nlweb-mcp-query-transpiler = "nlweb_mcp_query_transpiler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nlweb_mcp_query_transpiler*"]
